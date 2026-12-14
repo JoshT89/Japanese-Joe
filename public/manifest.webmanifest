@@ -1,0 +1,18 @@
+{
+  "name": "Japanese Joe — ジョーの日本語道場",
+  "short_name": "Japanese Joe",
+  "description": "Mobile-first Japanese dojo for beginners: Hiragana mnemonics, mora rhythm, pitch accent, survival phrases, and mini-tests.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EF",
+  "theme_color": "#D94126",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

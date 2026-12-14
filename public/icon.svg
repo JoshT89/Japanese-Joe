@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="100%" stop-color="#F1E5D3"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E85337"/>
+      <stop offset="100%" stop-color="#C63218"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="242" r="154" fill="url(#sun)"/>
+  <text x="256" y="294" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="184" fill="#FAF6EF">あ</text>
+  <rect x="136" y="424" width="240" height="28" rx="14" fill="#1B1F2A"/>
+</svg>

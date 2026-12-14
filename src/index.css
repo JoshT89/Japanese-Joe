@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-washi: #FAF6EF;
+    --bg-card: #FFFFFF;
+    --bg-subtle: #F2EBE0;
+    --ink-primary: #1B1F2A;
+    --ink-secondary: #5B606E;
+    --torii: #D94126;
+    --torii-deep: #B8321A;
+    --matcha: #2E7D5B;
+    --indigo: #2B4C7E;
+    --gold: #C88A1E;
+    --border-soft: rgba(27, 31, 42, 0.09);
+  }
+
+  .dark {
+    --bg-washi: #12151C;
+    --bg-card: #1B202B;
+    --bg-subtle: #242B38;
+    --ink-primary: #F5F1E8;
+    --ink-secondary: #A6ADBD;
+    --torii: #F05A3F;
+    --torii-deep: #D94126;
+    --matcha: #46B081;
+    --indigo: #6A9BE0;
+    --gold: #E8B14A;
+    --border-soft: rgba(245, 241, 232, 0.1);
+  }
+
+  html, body {
+    background-color: var(--bg-washi);
+    color: var(--ink-primary);
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior-y: contain;
+  }
+
+  .font-jp {
+    font-family: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', sans-serif;
+  }
+}
+
+/* Subtle washi paper dot-grain backdrop */
+.washi-bg {
+  background-color: var(--bg-washi);
+  background-image:
+    radial-gradient(rgba(217, 65, 38, 0.045) 1px, transparent 1px),
+    radial-gradient(rgba(43, 76, 126, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.dark .washi-bg {
+  background-image:
+    radial-gradient(rgba(240, 90, 63, 0.06) 1px, transparent 1px),
+    radial-gradient(rgba(106, 155, 224, 0.05) 1px, transparent 1px);
+}
+
+/* Safe area bottom padding for notched phones */
+.pb-safe {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: max(0.5rem, env(safe-area-inset-top));
+}
+
+/* Smooth micro-animations */
+@keyframes popIn {
+  0% { transform: scale(0.92); opacity: 0; }
+  65% { transform: scale(1.03); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(217, 65, 38, 0.45); }
+  70% { transform: scale(1); box-shadow: 0 0 0 12px rgba(217, 65, 38, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(217, 65, 38, 0); }
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(8px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.animate-pop {
+  animation: popIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-shake {
+  animation: shakeX 0.38s ease-in-out;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 1.4s infinite;
+}
+
+.animate-float-up {
+  animation: floatUp 0.26s ease-out forwards;
+}
+
+/* Hide scrollbars cleanly on horizontal chip bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

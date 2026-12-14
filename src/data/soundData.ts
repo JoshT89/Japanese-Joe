@@ -1,0 +1,170 @@
+import { PitchPair } from '../types';
+
+export interface VowelGuide {
+  kana: string;
+  romaji: string;
+  englishAnchor: string;
+  mouthTip: string;
+  example: string;
+}
+
+export const FIVE_VOWELS_GUIDE: VowelGuide[] = [
+  { kana: 'あ', romaji: 'a', englishAnchor: 'fAther', mouthTip: 'Drop jaw cleanly — never "ay" or "uh".', example: 'あさ (asa)' },
+  { kana: 'い', romaji: 'i', englishAnchor: 'fEEt', mouthTip: 'Crisp, short smile — never "ih".', example: 'いぬ (inu)' },
+  { kana: 'う', romaji: 'u', englishAnchor: 'flU (relaxed)', mouthTip: 'Keep lips flat & relaxed, NOT puckered!', example: 'うみ (umi)' },
+  { kana: 'え', romaji: 'e', englishAnchor: 'pEt', mouthTip: 'Pure short "eh" — stop before gliding into "y".', example: 'えき (eki)' },
+  { kana: 'お', romaji: 'o', englishAnchor: 'mOre', mouthTip: 'Clean rounded "oh" — no trailing "w"!', example: 'おちゃ (ocha)' },
+];
+
+export const PITCH_PAIRS: PitchPair[] = [
+  {
+    id: 'pair-ojisan',
+    category: 'long-vowel',
+    categoryLabel: 'Long Vowel Timing',
+    lessonTitle: 'Uncle vs. Grandfather (4 beats vs 5 beats)',
+    explanation: 'Every kana — including ん! — gets ONE equal beat (mora). Stretch "ji" for one extra beat and you just aged your uncle by 30 years!',
+    a: {
+      jp: 'おじさん',
+      kana: 'おじさん',
+      romaji: 'o-ji-sa-n',
+      meaning: 'Uncle / middle-aged man',
+      morae: ['お', 'じ', 'さ', 'ん'],
+      pitch: ['L', 'H', 'H', 'H'],
+      emoji: '👨',
+    },
+    b: {
+      jp: 'おじいさん',
+      kana: 'おじいさん',
+      romaji: 'o-ji-i-sa-n',
+      meaning: 'Grandfather',
+      morae: ['お', 'じ', 'い', 'さ', 'ん'],
+      pitch: ['L', 'H', 'L', 'L', 'L'],
+      emoji: '👴',
+    },
+  },
+  {
+    id: 'pair-kite',
+    category: 'double-consonant',
+    categoryLabel: 'Small っ Pause',
+    lessonTitle: 'Come! vs. Postage Stamp',
+    explanation: 'The tiny っ (sokuon) is a silent 1-beat micro-pause where you hold your breath before popping the next consonant!',
+    a: {
+      jp: 'きて',
+      kana: 'きて',
+      romaji: 'ki-te',
+      meaning: 'Come here! (2 beats)',
+      morae: ['き', 'て'],
+      pitch: ['H', 'L'],
+      emoji: '👋',
+    },
+    b: {
+      jp: 'きって',
+      kana: 'きって',
+      romaji: 'ki-[pause]-te',
+      meaning: 'Postage stamp (3 beats)',
+      morae: ['き', 'っ', 'て'],
+      pitch: ['L', 'H', 'H'],
+      emoji: '📮',
+    },
+  },
+  {
+    id: 'pair-hashi',
+    category: 'pitch',
+    categoryLabel: 'Pitch Melody',
+    lessonTitle: 'Chopsticks vs. Bridge',
+    explanation: 'Same exact spelling in kana — only the musical pitch drop separates them! Listen for HIGH→low vs low→HIGH.',
+    a: {
+      jp: 'はし (箸)',
+      kana: 'はし',
+      romaji: 'HA-shi',
+      meaning: 'Chopsticks (drops down)',
+      morae: ['は', 'し'],
+      pitch: ['H', 'L'],
+      emoji: '🥢',
+    },
+    b: {
+      jp: 'はし (橋)',
+      kana: 'はし',
+      romaji: 'ha-SHI',
+      meaning: 'Bridge (rises up)',
+      morae: ['は', 'し'],
+      pitch: ['L', 'H'],
+      emoji: '🌉',
+    },
+  },
+  {
+    id: 'pair-biru',
+    category: 'long-vowel',
+    categoryLabel: 'Long Vowel Timing',
+    lessonTitle: 'Building vs. Beer (Crucial at Izakayas!)',
+    explanation: 'In Katakana, the dash ー stretches the vowel for one full beat. Don’t accidentally order a "building" instead of a "beer"!',
+    a: {
+      jp: 'ビル',
+      kana: 'びる',
+      romaji: 'bi-ru',
+      meaning: 'Building (2 beats)',
+      morae: ['ビ', 'ル'],
+      pitch: ['H', 'L'],
+      emoji: '🏢',
+    },
+    b: {
+      jp: 'ビール',
+      kana: 'びーる',
+      romaji: 'bi-i-ru',
+      meaning: 'Beer (3 beats!)',
+      morae: ['ビ', 'ー', 'ル'],
+      pitch: ['H', 'L', 'L'],
+      emoji: '🍺',
+    },
+  },
+  {
+    id: 'pair-ame',
+    category: 'pitch',
+    categoryLabel: 'Pitch Melody',
+    lessonTitle: 'Rain vs. Candy',
+    explanation: 'Think of rain falling DOWN (High → Low: A-me), while candy lifts your mood UP (Low → High: a-ME)!',
+    a: {
+      jp: 'あめ (雨)',
+      kana: 'あめ',
+      romaji: 'A-me',
+      meaning: 'Rain (falls down)',
+      morae: ['あ', 'め'],
+      pitch: ['H', 'L'],
+      emoji: '🌧️',
+    },
+    b: {
+      jp: 'あめ (飴)',
+      kana: 'あめ',
+      romaji: 'a-ME',
+      meaning: 'Candy (rises up)',
+      morae: ['あ', 'め'],
+      pitch: ['L', 'H'],
+      emoji: '🍬',
+    },
+  },
+  {
+    id: 'pair-koko',
+    category: 'long-vowel',
+    categoryLabel: 'Long Vowel Timing',
+    lessonTitle: 'Here vs. High School (2 beats vs 4 beats)',
+    explanation: 'Hear how every single mora gets steady metronome time: ko·ko (2 beats) vs ko·u·ko·u (4 beats).',
+    a: {
+      jp: 'ここ',
+      kana: 'ここ',
+      romaji: 'ko-ko',
+      meaning: 'Here',
+      morae: ['こ', 'こ'],
+      pitch: ['L', 'H'],
+      emoji: '📍',
+    },
+    b: {
+      jp: 'こうこう',
+      kana: 'こうこう',
+      romaji: 'ko-o-ko-o',
+      meaning: 'High school',
+      morae: ['こ', 'う', 'こ', 'う'],
+      pitch: ['L', 'H', 'H', 'H'],
+      emoji: '🏫',
+    },
+  },
+];
